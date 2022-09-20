@@ -1,0 +1,1 @@
+Assorted tech journals for each of my classes.
